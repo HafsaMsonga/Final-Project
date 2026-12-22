@@ -1,0 +1,60 @@
+{
+  "dataset": "archived synthetic holdout only",
+  "baseline": {
+    "rows": 743,
+    "selected": 85,
+    "inactive_found": 61,
+    "auc": 0.6087410306588389,
+    "brier": 0.24011873734890907,
+    "precision_at_k": 0.7176470588235294,
+    "prevalence": 0.49125168236877526,
+    "sex": {
+      "fnr_gap": 0.020564079709683547,
+      "dp_gap": 0.012646857760607935,
+      "eo_gap": 0.020564079709683547,
+      "di_ratio": 0.8968490663900415,
+      "inconclusive": false,
+      "review": false
+    },
+    "age_band": {
+      "fnr_gap": 0.1057574520212331,
+      "dp_gap": 0.07526439482961222,
+      "eo_gap": 0.1057574520212331,
+      "di_ratio": 0.5027173913043478,
+      "inconclusive": false,
+      "review": true
+    },
+    "region": {
+      "fnr_gap": 0.007139626542611577,
+      "dp_gap": 0.02574980574980576,
+      "eo_gap": 0.0560193913277673,
+      "di_ratio": 0.7922257053291535,
+      "inconclusive": false,
+      "review": false
+    },
+    "travel_cluster": {
+      "fnr_gap": 0.013868962219033998,
+      "dp_gap": 0.020185886870677794,
+      "eo_gap": 0.0639077340569878,
+      "di_ratio": 0.8326524862656712,
+      "inconclusive": false,
+      "review": false
+    },
+    "deployment_approved": false
+  },
+  "lineage": {
+    "training_hashes": {
+      "pipeline/data/processed/training_DEMO.csv": "9eacd5741a0641a2482b89111f02842c87210ac3722e8aa81e10cb28d91e429d",
+      "model/data/training_DEMO.csv": "9eacd5741a0641a2482b89111f02842c87210ac3722e8aa81e10cb28d91e429d",
+      "dashboard/data/training_DEMO.csv": "9eacd5741a0641a2482b89111f02842c87210ac3722e8aa81e10cb28d91e429d"
+    },
+    "model_hashes": {
+      "model/models/forest.joblib": "61adf39b16b6774d91f86d8d74f051fd157f3a81e62b563f48078d13ca416389",
+      "dashboard/models/forest.joblib": "61adf39b16b6774d91f86d8d74f051fd157f3a81e62b563f48078d13ca416389"
+    },
+    "training_matches_manifest": true,
+    "model_identical": true
+  },
+  "current_cohort": null,
+  "drift_status": "NOT MEASURED: no later labelled cohort"
+}
