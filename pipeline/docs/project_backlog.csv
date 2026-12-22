@@ -1,0 +1,9 @@
+ID,Title,Sprint,Owner role,Depends on,Path,Acceptance,Status
+D01,Dictionary and privacy contract,S1,M&E lead,,docs/,All source keys types permissions and missingness documented,Backlog
+D02,Synthetic generator and quality checks,S1,Analyst,D01,src/,Seeded generation yields >=5000 profiles and valid keys,Backlog
+D03,Ingestion and quarantine,S2,Analyst,D02,src/,Invalid rows quarantined with reason; valid rows reconciled,Backlog
+D04,Dated features and labels,S2,Analyst,D03,src/,No future events; unknown follow-up excluded,Backlog
+D05,Model and rule comparison,S3,Analyst,D04,src/,Same k and cohort; precision calibration and grouped splits reported,Backlog
+D06,Fairness and explanations,S3,M&E lead,D05,docs/,FNR gaps counts uncertainty and local reasons reviewed,Backlog
+D07,Dashboard and action logging,S4,Analyst,D06,app/,Filters under 5 seconds; authorised roles and overrides demonstrated,Backlog
+D08,Release and acceptance,S4,IT reviewer,D07,docs/,Rollback access and refresh checks pass; approvals recorded,Backlog

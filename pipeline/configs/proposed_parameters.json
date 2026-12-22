@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "minimum_households": 5000,
+  "horizon_days": 90,
+  "weekly_capacity_k": null,
+  "fnr_gap_review_threshold": 0.1,
+  "minimum_group_cases": 30,
+  "published_cell_minimum": 10
+}

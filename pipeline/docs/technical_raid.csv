@@ -1,0 +1,11 @@
+ID,Type,Item and trigger,Owner,Response and evidence,Review,Status
+R1,Risk,Feature leakage; any event after decision date,Analyst,Block build; date assertions and separated cohorts,Weekly,Open
+R2,Risk,Low remote coverage or FNR gap above 0.10,M&E lead,Review missingness and routes; retest and record decision,Weekly,Open
+R3,Risk,Use of score for lending or adverse exclusion,Coordinator,Prohibit eligibility use; train users and inspect overrides,Weekly,Open
+R4,Risk,Unauthorised personal-data export or access,Protection lead,Pause access; investigate logs and follow incident procedure,Weekly,Open
+R5,Risk,Synthetic patterns give misleading model confidence,Analyst,Vary assumptions; label findings simulated; validate separately before pilot,Each model review,Open
+A1,Assumption,Mentors have a verified weekly capacity k,Field lead,Confirm available slots before ranking; otherwise manual list,Before S3,Unverified
+A2,Assumption,Future activity flags represent customer initiation,Branch steward,Validate definitions against permitted sample before pilot,Before pilot,Unverified
+I1,Issue,No authenticated GitHub repository or board yet,Learner,Publish prepared repository; create board and capture evidence,Before submission,Open
+D1,Dependency,Approved hosting lawful basis and sharing for real data,Protection lead,No live pilot until documented approval and transfer checks,Before pilot,Pending
+D2,Dependency,Azure resources licensing and reviewer availability,IT lead,Confirm budget and access; use local synthetic development meanwhile,Before deployment,Pending

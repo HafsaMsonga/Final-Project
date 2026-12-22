@@ -1,0 +1,212 @@
+{
+  "success": true,
+  "results": [
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "dreams_demo_source-household_features",
+          "column": "household_id"
+        },
+        "meta": {},
+        "id": "58822f99-7121-4723-b0df-a96ace57d549",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 6000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_unique",
+        "kwargs": {
+          "batch_id": "dreams_demo_source-household_features",
+          "column": "household_id"
+        },
+        "meta": {},
+        "id": "be632b97-2ab8-42ea-9d65-80cb0e836d82",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 6000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "dreams_demo_source-household_features",
+          "column": "region"
+        },
+        "meta": {},
+        "id": "ab2d0209-c083-421b-ac48-1a3041fac0ec",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 6000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_in_set",
+        "kwargs": {
+          "batch_id": "dreams_demo_source-household_features",
+          "column": "region",
+          "value_set": [
+            "Tabora",
+            "Katavi"
+          ]
+        },
+        "meta": {},
+        "id": "668e9d05-152a-40e6-a710-58afddff1a21",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 6000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "dreams_demo_source-household_features",
+          "column": "enrolment_date"
+        },
+        "meta": {},
+        "id": "de309664-05bd-49ff-87fd-41e67357ca02",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 6000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_table_row_count_to_be_between",
+        "kwargs": {
+          "batch_id": "dreams_demo_source-household_features",
+          "min_value": 5000,
+          "max_value": 1000000
+        },
+        "meta": {},
+        "id": "196368e4-b488-46aa-859d-3ba867e598b5",
+        "severity": "critical"
+      },
+      "result": {
+        "observed_value": 6000
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    }
+  ],
+  "suite_name": "dreams_household_quality",
+  "suite_parameters": {},
+  "statistics": {
+    "evaluated_expectations": 6,
+    "successful_expectations": 6,
+    "unsuccessful_expectations": 0,
+    "success_percent": 100.0
+  },
+  "meta": {
+    "great_expectations_version": "1.25.0",
+    "batch_spec": {
+      "batch_data": "PandasDataFrame"
+    },
+    "batch_markers": {
+      "ge_load_time": "20261125T201900.146704Z",
+      "pandas_data_fingerprint": "b5f7b5b2666de51ff9c8f27cbb407620"
+    },
+    "active_batch_definition": {
+      "datasource_name": "dreams_demo_source",
+      "data_connector_name": "fluent",
+      "data_asset_name": "household_features",
+      "batch_identifiers": {
+        "dataframe": "<DATAFRAME>"
+      }
+    },
+    "validation_id": "725f4687-8aef-4397-8f95-6aedff034fb2",
+    "checkpoint_id": "f160f490-5215-41c9-a432-0240c8e6cccf",
+    "run_id": {
+      "run_name": null,
+      "run_time": "2026-11-25T23:19:00.144478+03:00"
+    },
+    "validation_time": "2026-11-25T20:19:00.144478+00:00",
+    "batch_parameters": {
+      "dataframe": "<DATAFRAME>"
+    }
+  },
+  "id": null
+}

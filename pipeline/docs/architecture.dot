@@ -1,0 +1,10 @@
+digraph G {rankdir=TB; graph [bgcolor="white",pad="0.2",nodesep="0.35",ranksep="0.35"]; node [shape=box,style="rounded,filled",fillcolor="#EDF3F8",fontname="Arial",fontsize=12,margin="0.18,0.1"]; edge [fontname="Arial",fontsize=10,color="#526575"];
+a[label="Synthetic CSV sources\nHouseholds | groups | events | capacity"];
+b[label="Azure Data Factory to Blob Storage\nStaged inputs and restricted DVC manifests"];
+c[label="Python validation to PostgreSQL\nQuarantine failures | accepted tables | dated features"];
+d[label="scikit-learn and MLflow\nLogistic baseline | tree challenger | SHAP | fairness"];
+e[label="Python capacity rules\nWeekly list | remote coverage | human review"];
+f[label="Streamlit in Docker on Azure App Service\nCoverage | onboarding | reasons | action log"];
+g[label="GitHub Actions and approved releases\nCode checks | release versions | rollback",fillcolor="#F3F3F3"];
+h[label="Entra ID and managed secrets\nAccess roles | encryption | audit logs",fillcolor="#F3F3F3"];
+a->b->c->d->e->f; f->c[label="Corrections and outcomes",style=dashed];g->d[style=dashed];g->f[style=dashed];h->b[style=dashed];h->f[style=dashed];}

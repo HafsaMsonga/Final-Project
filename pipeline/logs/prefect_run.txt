@@ -1,0 +1,12 @@
+23:18:53.461 | INFO    | prefect - Starting temporary server on http://127.0.0.1:8984
+See https://www.prefect.io/docs/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+23:18:58.349 | INFO    | Flow run 'burgundy-mantis' - Beginning flow run 'burgundy-mantis' for flow 'DREAMS synthetic demonstration data pipeline'
+23:18:59.449 | INFO    | Task run 'extract-9f1' - Finished in state Completed()
+23:19:00.098 | INFO    | Task run 'transform-00e' - Finished in state Completed()
+23:19:00.113 | INFO    | great_expectations.data_context.types.base - Created temporary directory '/tmp/tmp_lie7_nc' for ephemeral docs site
+Calculating Metrics:   0%|          | 0/28 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/28 [00:00<?, ?it/s]Calculating Metrics:   7%|▋         | 2/28 [00:00<00:00, 5252.73it/s]Calculating Metrics:   7%|▋         | 2/28 [00:00<00:00, 3839.18it/s]Calculating Metrics:  11%|█         | 3/28 [00:00<00:00, 5152.71it/s]Calculating Metrics:  11%|█         | 3/28 [00:00<00:00, 4438.42it/s]Calculating Metrics:  29%|██▊       | 8/28 [00:00<00:00, 1679.65it/s]Calculating Metrics:  29%|██▊       | 8/28 [00:00<00:00, 1635.21it/s]Calculating Metrics: 100%|██████████| 28/28 [00:00<00:00, 2413.59it/s]Calculating Metrics: 100%|██████████| 28/28 [00:00<00:00, 2389.58it/s]Calculating Metrics: 100%|██████████| 28/28 [00:00<00:00, 2380.08it/s]Calculating Metrics: 100%|██████████| 28/28 [00:00<00:00, 2364.03it/s]
+23:19:00.404 | INFO    | Task run 'quality_gate-14a' - Finished in state Completed()
+23:19:00.656 | INFO    | Task run 'representation_gate-0a2' - Finished in state Completed()
+23:19:00.664 | INFO    | Task run 'release-72d' - Finished in state Completed()
+23:19:00.688 | INFO    | Flow run 'burgundy-mantis' - Finished in state Completed()
+23:19:00.713 | INFO    | prefect - Stopping temporary server on http://127.0.0.1:8984

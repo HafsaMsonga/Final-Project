@@ -1,0 +1,10 @@
+ID,Category,Description,Severity/status,Owner,Response
+R1,Risk,Data source fails real-record requirement,High,Course reviewer + M&E lead,"Verify approved real dataset >=5,000 before Module 3; document gap"
+R2,Risk,Private account or household data disclosed,High,Compliance lead,Pseudonymise; restricted access; no Git/LLM uploads
+R3,Risk,Future label leaks into model features,High,Data scientist,Temporal cut-offs and leakage tests
+R4,Risk,Remote/low-access groups under-served,High,Field operations lead,Capacity reservation; group coverage and FNR audits
+A1,Assumption,Access to verified programme records can be arranged,Open,Project coordinator,Confirm data owner and permissions; fallback is no live analysis
+A2,Assumption,Mentor capacity k can be agreed weekly,Open,Field operations lead,Time and vehicle capacity check
+I1,Issue,No approved beneficiary-level extract supplied,Open,M&E lead,Block real-data claims until validation
+D1,Dependency,IT and compliance approve environment,Open,IT lead,Architecture/security sign-off before deployment
+D2,Dependency,GitHub repository/board must be created online,Open,Project owner,Publish package; create actual board; capture screenshot

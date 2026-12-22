@@ -1,0 +1,11 @@
+Table,Grain and key,Fields and types,Validation and missingness,Source
+households,One fictional household; household_id PK,household_id:str; group_id:str FK; region:enum; age_band:enum; sex:enum; enrolment_date:date,Unique ID; region Tabora/Katavi; protected attributes may be unknown,Generated roster
+groups,One group; group_id PK,group_id:str; region:enum; route_cluster:str; remote_flag:bool,Unique group; valid region; route_cluster required,Generated group roster
+mentorship,One attendance event; event_id PK,event_id:str; household_id:str FK; event_date:date; received_at:datetime; attended:bool?,Valid household; received_at not before event; null attendance is unknown,Generated mentor log
+accounts,One account per household in prototype; household_id PK FK,household_id:str; opened_date:date; closed_date:date?,Close not before opening; absent row means no account,Generated account registry
+activity,One account event; event_id PK,event_id:str; household_id:str FK; event_date:date; received_at:datetime; customer_initiated:bool,Event after opening; no balances or account numbers,Generated activity log
+observations,One household coverage window; household_id PK FK,household_id:str; observation_end:date,Required for labels; missing date makes label unknown,Generated extract metadata
+capacity,One route per week; week_start plus route_cluster PK,week_start:date; route_cluster:str; visit_slots:int; available:bool,Slots >=0; inaccessible route gets zero slots; k=sum slots,Generated field plan
+features,One household decision; household_id plus decision_date PK,household_id:str; decision_date:date; days_since_activity:float?; attendance_90d:float?; savings_frequency_90d:float?; target_inactive_90d:int?,Feature windows end before decision; label null unless 90-day follow-up complete,Derived from generated events
+savings,One group savings event; event_id PK,event_id:str; household_id:str FK; event_date:date; saved:bool?,Null is unobserved; no personal financial amounts,Generated savings log
+actions,One household recommendation per decision; action_id PK,action_id:str; household_id:str FK; decision_date:date; score:float; model_version:str; reason_codes:str; reviewer_role:str; contacted_date:date?; override_reason:str?,"Score in [0,1]; dates valid; override requires reason; access restricted in pilot",Derived scores and reviewer entries

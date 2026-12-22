@@ -1,0 +1,103 @@
+{"time_utc": "2026-11-25T20:13:35.657931+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:13:35.658982+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:13:35.698563+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:13:35.703010+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:13:35.720208+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:13:35.724692+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:13:35.725269+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:13:35.743971+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:13:35.757196+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:13:35.758431+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:13:35.769763+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:13:35.772009+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:13:35.780208+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:13:35.782996+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:13:35.784062+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:13:35.791425+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:13:36.425399+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "household_features_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:13:36.438288+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "training_DEMO.csv", "rows": 3715}
+{"time_utc": "2026-11-25T20:13:36.440800+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "onboarding_DEMO.csv", "rows": 1943}
+{"time_utc": "2026-11-25T20:13:36.448328+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "protected_audit_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:13:36.449261+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "quarantine_DEMO.csv", "rows": 3}
+{"time_utc": "2026-11-25T20:13:36.449767+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "capacity_DEMO.csv", "rows": 20}
+{"time_utc": "2026-11-25T20:13:36.452385+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "validation_report.json", "rows": null}
+{"time_utc": "2026-11-25T20:13:59.737897+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "feature table for restricted bias assessment", "rows": null}
+{"time_utc": "2026-11-25T20:13:59.973397+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "Fairlearn subgroup report", "rows": null}
+{"time_utc": "2026-11-25T20:14:30.649664+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:14:30.650447+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:14:30.678032+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:14:30.681563+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:14:30.696185+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:14:30.700727+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:14:30.701308+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:14:30.714308+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:14:30.730930+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:14:30.732253+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:14:30.742396+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:14:30.745338+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:14:30.752210+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:14:30.755632+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:14:30.756703+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:14:30.763565+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:14:31.352703+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "household_features_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:14:31.365442+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "training_DEMO.csv", "rows": 3715}
+{"time_utc": "2026-11-25T20:14:31.368321+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "onboarding_DEMO.csv", "rows": 1943}
+{"time_utc": "2026-11-25T20:14:31.376020+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "protected_audit_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:14:31.376984+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "quarantine_DEMO.csv", "rows": 3}
+{"time_utc": "2026-11-25T20:14:31.377629+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "capacity_DEMO.csv", "rows": 20}
+{"time_utc": "2026-11-25T20:14:31.380225+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "validation_report.json", "rows": null}
+{"time_utc": "2026-11-25T20:14:31.702674+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "feature table for restricted bias assessment", "rows": null}
+{"time_utc": "2026-11-25T20:14:31.942050+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "Fairlearn subgroup report", "rows": null}
+{"time_utc": "2026-11-25T20:15:43.410554+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:15:43.411537+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:15:43.447769+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:15:43.451347+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:15:43.470519+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:15:43.477424+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:15:43.478375+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:15:43.493175+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:15:43.511797+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:15:43.513124+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:15:43.523776+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:15:43.526709+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:15:43.534547+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:15:43.537328+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:15:43.538232+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:15:43.544996+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:15:44.193381+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "household_features_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:15:44.205667+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "training_DEMO.csv", "rows": 3715}
+{"time_utc": "2026-11-25T20:15:44.208410+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "onboarding_DEMO.csv", "rows": 1943}
+{"time_utc": "2026-11-25T20:15:44.216574+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "protected_audit_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:15:44.217599+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "quarantine_DEMO.csv", "rows": 3}
+{"time_utc": "2026-11-25T20:15:44.218246+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "capacity_DEMO.csv", "rows": 20}
+{"time_utc": "2026-11-25T20:15:44.221137+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "validation_report.json", "rows": null}
+{"time_utc": "2026-11-25T20:15:44.575142+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "feature table for restricted bias assessment", "rows": null}
+{"time_utc": "2026-11-25T20:15:44.798455+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "Fairlearn subgroup report", "rows": null}
+{"time_utc": "2026-11-25T20:18:59.378908+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:18:59.379809+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:18:59.406282+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:18:59.409767+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:18:59.423451+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:18:59.427711+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:18:59.428393+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:18:59.443280+00:00", "actor_role": "local_pipeline_service", "event": "generate_write", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:18:59.458774+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/households", "rows": 6012}
+{"time_utc": "2026-11-25T20:18:59.460566+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/groups", "rows": 200}
+{"time_utc": "2026-11-25T20:18:59.471389+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/mentorship", "rows": 15098}
+{"time_utc": "2026-11-25T20:18:59.473724+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/accounts", "rows": 4057}
+{"time_utc": "2026-11-25T20:18:59.483372+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/activity", "rows": 10112}
+{"time_utc": "2026-11-25T20:18:59.486726+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/observations", "rows": 6000}
+{"time_utc": "2026-11-25T20:18:59.487759+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/capacity", "rows": 20}
+{"time_utc": "2026-11-25T20:18:59.494082+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "raw/savings", "rows": 9027}
+{"time_utc": "2026-11-25T20:19:00.067518+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "household_features_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:19:00.080550+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "training_DEMO.csv", "rows": 3715}
+{"time_utc": "2026-11-25T20:19:00.083037+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "onboarding_DEMO.csv", "rows": 1943}
+{"time_utc": "2026-11-25T20:19:00.090475+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "protected_audit_DEMO.csv", "rows": 6000}
+{"time_utc": "2026-11-25T20:19:00.091661+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "quarantine_DEMO.csv", "rows": 3}
+{"time_utc": "2026-11-25T20:19:00.092334+00:00", "actor_role": "local_pipeline_service", "event": "transform_write", "asset": "capacity_DEMO.csv", "rows": 20}
+{"time_utc": "2026-11-25T20:19:00.094952+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "validation_report.json", "rows": null}
+{"time_utc": "2026-11-25T20:19:00.113607+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "household_features_DEMO.csv for GX", "rows": 6000}
+{"time_utc": "2026-11-25T20:19:00.402982+00:00", "actor_role": "local_pipeline_service", "event": "validate_write", "asset": "GX suite result and Data Docs", "rows": null}
+{"time_utc": "2026-11-25T20:19:00.419735+00:00", "actor_role": "local_pipeline_service", "event": "read", "asset": "feature table for restricted bias assessment", "rows": null}
+{"time_utc": "2026-11-25T20:19:00.654533+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "Fairlearn subgroup report", "rows": null}
+{"time_utc": "2026-11-25T20:19:00.662026+00:00", "actor_role": "local_pipeline_service", "event": "write", "asset": "release_ready.json", "rows": null}

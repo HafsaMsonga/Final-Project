@@ -1,0 +1,11 @@
+     attribute   category  count  label_availability  low_n  availability_gap  investigate
+        region     Katavi   2360            0.603390  False          0.026006        False
+        region     Tabora   3640            0.629396  False          0.026006        False
+           sex          F   3763            0.616264  False          0.007786        False
+           sex          M   2237            0.624050  False          0.007786        False
+      age_band      18-24   1502            0.597204  False          0.034558        False
+      age_band      25-34   1511            0.624090  False          0.034558        False
+      age_band      35-49   1545            0.623948  False          0.034558        False
+      age_band        50+   1442            0.631761  False          0.034558        False
+travel_cluster accessible   3990            0.630326  False          0.033311        False
+travel_cluster     remote   2010            0.597015  False          0.033311        False

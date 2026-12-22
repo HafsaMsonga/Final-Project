@@ -1,0 +1,6 @@
+pandas==2.2.3
+numpy==2.3.5
+prefect==3.9.5
+great_expectations==1.25.0
+pytest==9.2.0
+fairlearn==0.15.0

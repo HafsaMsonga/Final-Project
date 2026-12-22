@@ -1,0 +1,4 @@
+event_id,household_id,event_date,received_at,attended,source,reason,customer_initiated,saved
+BAD-ORPHAN,UNKNOWN,2025-08-01,2025-08-02,1.0,mentorship,orphan_household,,
+BAD-DATE,DEMO-00000,,2025-08-02,1.0,mentorship,invalid_event_date,,
+BAD-BOOL,DEMO-00001,2025-08-01,2025-08-02,7.0,mentorship,invalid_boolean,,

@@ -1,0 +1,63 @@
+{
+  "dataset_kind": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "seed": 42,
+  "rows": 6000,
+  "labelled_rows": 3715,
+  "onboarding_rows": 1943,
+  "unknown_account_rows": 342,
+  "weekly_k": 85,
+  "checks": {
+    "minimum_5000": true,
+    "unique_decision_key": true,
+    "required_keys": true,
+    "no_direct_pii": true,
+    "valid_regions": true,
+    "enrolment_required": true,
+    "attendance_range": true,
+    "savings_range": true,
+    "days_since_nonnegative": true,
+    "labels_binary": true,
+    "unknown_unlabelled": true,
+    "no_account_unlabelled": true
+  },
+  "raw_rows": {
+    "households": 6012,
+    "groups": 200,
+    "mentorship": 15098,
+    "accounts": 4057,
+    "activity": 10112,
+    "observations": 6000,
+    "capacity": 20,
+    "savings": 9027
+  },
+  "exact_duplicates_removed": {
+    "households": 12,
+    "groups": 0,
+    "mentorship": 8,
+    "accounts": 0,
+    "activity": 0,
+    "observations": 0,
+    "capacity": 0,
+    "savings": 0
+  },
+  "quarantined_events": 3,
+  "unmatched_households": 0,
+  "output_sha256": {
+    "household_features_DEMO.csv": "99301e2528d6be815acd69ee5c75bf62350cec573b4a1153235d9ea877542f54",
+    "training_DEMO.csv": "9eacd5741a0641a2482b89111f02842c87210ac3722e8aa81e10cb28d91e429d",
+    "onboarding_DEMO.csv": "367440c9d4f2ac94ce76e23f0c65eb06e341e955949580e031e60ef2387675db",
+    "protected_audit_DEMO.csv": "d27828c066f3891ae964344b7d01ea1741e768324cac27513070b3ac869fc4cb",
+    "quarantine_DEMO.csv": "dc1e83b875502d387479dc3f8651a01f12cd8fa7e8f53d2be4f5d80c68d2758b",
+    "capacity_DEMO.csv": "5ba9c670500180e6676e5acd9e12233ff0a50aa4183791188f855590b8223d97"
+  },
+  "source_sha256": {
+    "observations_demo.csv": "5ba378b1c349a9b8bfbd4d9a0a9516cc01ba5a766088a01b40a64d3219468b1f",
+    "groups_demo.csv": "aea7daa26e56398bba36bda8b817d5935762f10fcf9feacfbd0f93d74a543722",
+    "capacity_demo.csv": "5ba9c670500180e6676e5acd9e12233ff0a50aa4183791188f855590b8223d97",
+    "accounts_demo.csv": "7dc498e93f470ad30c674446abab11888d3954e9a893500bdc8991ee37fdd131",
+    "activity_demo.csv": "afe9ba2d92283802818809561027ebb0ed951f6cd1836122a4a715ce8b2e35ba",
+    "households_demo.csv": "250248f8fd428f873b20f9db3a8f1596e275c3be0681d09a30143fbf437ff95b",
+    "mentorship_demo.csv": "46d17deae2ac09cf1d145e6805c17f782141145e807a721dbb1e9f270fc04882",
+    "savings_demo.csv": "731ee81a8dfdb0b213c85d68221cc7773485c2a76478a043d13afbe4a47fdfa8"
+  }
+}
