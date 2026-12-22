@@ -1,59 +1,33 @@
-# DREAMS Module 4 validation pack
-Hafsa Msonga, BAN6800, 28 November 2026.
+# DREAMS Module 5 stakeholder dashboard
 
-This project uses the exact Module 3 seed-42 CSV, verified by SHA-256. No beneficiary records are present. The frozen candidate is a random forest, version 1 in the included MLflow SQLite registry, Staging and alias candidate. It is NOT approved for live deployment: the top-85 age FNR gap exceeds the 0.10 review trigger.
+Educational synthetic-data demonstration. No real beneficiary records. Original Module 4 forest and FastAPI route copied unchanged; deployment_approved stays false. No lending or automatic outreach use.
 
-## Open the report and evidence
-See ../00_START_HERE.txt. Disclosure materials are in ../02_AI_Disclosure/.
-- Main report: ../01_Model_Validation_Report/ (AI-assisted draft for independent review).
-- Fairness report and model card: documents/ (AI-assisted drafts for independent review).
-- SHAP notebook with actual captured outputs: notebooks/SHAP_Analysis.ipynb.
-- Serialized pipelines: models/forest.joblib and models/logistic.joblib.
-- Full scores, group counts, bootstrap intervals, counterfactuals and sensitivity: outputs/.
-- Actual MLflow run database: mlflow.db; artifact files: mlartifacts/.
-- Data provenance: data/module3_manifest.json and outputs/split_manifest.csv.
+## Local run
+Use Python 3.13 (original model was tested with scikit-learn 1.8.0). From this `dashboard` directory:
 
-## Reproduce
-From this directory, use Python 3.12:
+```sh
+python -m venv .venv
+# Activate your virtual environment, then:
+python -m pip install -r requirements.txt
+python api_demo.py
+python -m streamlit run app.py
 ```
-pip install -r requirements.txt
-python -m src.train
-python -m src.fairness
-python -m src.explain
-python -m src.plots
-python -m src.execute_notebook
-python -m pytest -q
-```
-Training creates new runs and registry versions while preserving existing history. It is not necessary to retrain to inspect delivered results. The notebook can run normally in Jupyter. In the producing environment a TCP kernel could not start, so execute_notebook.py executed its actual cells sequentially and captured stdout, tables and generated figures; this is recorded in notebook metadata.
 
-## Inspect real MLflow tracking
-After moving/unzipping this folder, first relocate artifact paths:
-```
-python -m src.restore_tracking
-mlflow ui --backend-store-uri sqlite:///mlflow.db --host 127.0.0.1 --port 5000
-```
-Open http://127.0.0.1:5000 and select DREAMS_Module4. Direct experiment link: http://127.0.0.1:5000/#/experiments/1 . This link works on the computer running the command, not as a public hosted service. All timestamps and failed development runs remain in the database. outputs/MLflow_Run_Extract.html is a human-readable export, not a fabricated UI screenshot.
+For a separately running local API:
 
-## Run the local prediction API
+```sh
+python -m uvicorn src.api:app --host 127.0.0.1 --port 8000
+# In another terminal:
+python api_demo.py --url http://127.0.0.1:8000
 ```
-uvicorn src.api:app --host 127.0.0.1 --port 8000
-```
-POST http://127.0.0.1:8000/predict with:
-```
-{"days_since_activity":20,"attendance_90d":0.5,"savings_frequency_90d":0.5,"attendance_unknown":0,"savings_unknown":0}
-```
-Historical fields may be null and will be imputed. Protected attributes and extra inputs are rejected. The response is an educational probability and threshold flag, not a route-feasible ranked list or lending decision. deployment_approved remains false. Tests exercise the endpoint with FastAPI TestClient, not a claimed public deployment.
 
-## Important interpretation
-- Train/validation/test = 2229/743/743; one decision date prevents temporal holdout.
-- Forest test ROC-AUC = 0.608741; precision@85 = 0.717647; target prevalence = 0.491252.
-- At threshold 0.5 the FNR is 0.569863, so substantial need remains missed.
-- Capacity top85 is separate from thresholding. The age FNR gap is 0.105757.
-- Four validation-calibrated Fairlearn postprocessors are diagnostic only. The age variant fails the review gate and is not a fixed-capacity policy. These variants are not served by the API.
-- DiCE alternatives include record-completion indicators and must be read as data-correction scenarios. Each was verified with the original entire pipeline.
-- Local perturbation stability does not prove rank, missingness or population-shift robustness.
+The Streamlit what-if view invokes the same FastAPI `/predict` endpoint using an in-process HTTP test client, so no separate public service is required. The standalone demo script can also call a real local HTTP server. API has no production authentication and must not be publicly exposed as a production service.
 
-## Remaining submission step
-No accessible live GitHub repository was returned, and the supplied prior project marked publication pending. Upload this project to the existing Module 2 repository and insert its real URL in the submission. Do not invent a hosted link. Review the official AI disclosure form and your institution's AI policy before submitting. The report and evidence do not guarantee a grade.
+## Required cloud deployment (not yet completed)
+1. Add the entire dashboard directory to your existing Module 2 GitHub repository. Keep the same relative paths and include the serialized model and synthetic CSVs. Do not add real beneficiary data, credentials or internal bank extracts.
+2. In Streamlit Community Cloud (https://share.streamlit.io/), sign in with GitHub and create an app for your repository, branch and `dashboard/app.py` path (or `app.py` if this folder is the repository root). Ensure the requirements file is alongside the app. Select a Python runtime compatible with scikit-learn 1.8.0.
+3. Deploy; inspect logs, verify all four tabs work, including Fairlearn custom top-k checks. Confirm the default top-85 results are 61 inactive, 71.8% precision, and age missed-case gap 10.6 pp. Verify what-if score 62.9% to 47.6% when a missing date is replaced with 52 days.
+4. Open the URL in an incognito window to verify access. Replace the URL placeholder on slide 13 with the actual accessible dashboard URL and make it clickable. Record the GitHub link and include it in the slide notes or appendix.
 
-The assignment prohibits hypothetical data; instructor acceptance of the exact Module 3 synthetic export is not established. Obtain confirmation or replace with authorised data and revalidate. See ../00_START_HERE.txt.
+## Evidence status
+Executed locally: original API, three demo predictions, top-85 and age-gap checks. Streamlit and Fairlearn were not installed in the current execution environment, so their interface/runtime and cloud deployment were not executed here. Archived fairness outputs from Module 4 are retained; custom calculations were checked against those outputs. The app optionally verifies custom metrics with Fairlearn when installed. `offline_preview.html` offers an independent browser-based preview using archived data, not the required hosted dashboard.
