@@ -1,0 +1,30 @@
+name: Publish synthetic demonstration
+on:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r model/requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: cd model && python -m pytest -q
+      - run: python monitoring/check.py
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    environment: synthetic-demo
+    steps:
+      - name: Request configured demo deployment
+        env:
+          API_DEPLOY_HOOK: ${{ secrets.API_DEPLOY_HOOK }}
+          MONITOR_DEPLOY_HOOK: ${{ secrets.MONITOR_DEPLOY_HOOK }}
+        run: |
+          set -e
+          test -n "$API_DEPLOY_HOOK" && test -n "$MONITOR_DEPLOY_HOOK" || { echo "Configure the two demo service deploy hooks first."; exit 1; }
+          curl --fail --silent --show-error --output /dev/null --request POST "$API_DEPLOY_HOOK"
+          curl --fail --silent --show-error --output /dev/null --request POST "$MONITOR_DEPLOY_HOOK"
+          echo "Deployment requested. Verify both public services before submission. No operational approval is granted."

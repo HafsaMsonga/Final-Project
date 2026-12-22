@@ -1,0 +1,25 @@
+DiCE. (n.d.). Quick introduction to generating counterfactual explanations using DiCE. https://interpret.ml/DiCE/notebooks/DiCE_getting_started.html
+
+Fairlearn. (n.d.-a). Common fairness metrics. https://fairlearn.org/main/user_guide/assessment/common_fairness_metrics.html
+
+Fairlearn. (n.d.-b). fairlearn.postprocessing.ThresholdOptimizer. https://fairlearn.org/v0.15/api_reference/generated/fairlearn.postprocessing.ThresholdOptimizer.html
+
+FastAPI. (n.d.). Testing. https://fastapi.tiangolo.com/tutorial/testing/
+
+Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. Advances in Neural Information Processing Systems, 30. https://arxiv.org/abs/1705.07874
+
+Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019). Model cards for model reporting. Proceedings of the Conference on Fairness, Accountability, and Transparency, 220-229. https://doi.org/10.1145/3287560.3287596
+
+MLflow. (n.d.). Model registry workflows. https://mlflow.org/docs/latest/ml/model-registry/workflow/
+
+Msonga, H. (2026a). DREAMS financial inclusion and mentorship analytics: Module 2 project overview and Module 3 data pipeline [Unpublished BAN6800 coursework]. Nexford University.
+
+Msonga, H. (2026b). DREAMS Module 4 model development and validation outputs [Reproducible code, synthetic data, MLflow runs and evaluation artifacts]. Nexford University.
+
+Scikit-learn. (n.d.-a). Common pitfalls and recommended practices. https://scikit-learn.org/stable/common_pitfalls.html
+
+Scikit-learn. (n.d.-b). Cross-validation: Evaluating estimator performance. https://scikit-learn.org/stable/modules/cross_validation.html
+
+Scikit-learn. (n.d.-c). Metrics and scoring: Quantifying the quality of predictions. https://scikit-learn.org/stable/modules/model_evaluation.html
+
+SHAP. (n.d.). shap.TreeExplainer. https://shap.readthedocs.io/en/stable/generated/shap.TreeExplainer.html

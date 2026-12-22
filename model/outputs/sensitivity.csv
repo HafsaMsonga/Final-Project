@@ -1,0 +1,4 @@
+feature,perturbation,mean_abs_probability_change,max_abs_probability_change,threshold_flip_rate
+days_since_activity,7.0,0.003551701983980857,0.04483545178334625,0.0
+attendance_90d,0.1,0.0008848635627486018,0.03468170502583745,0.0
+savings_frequency_90d,0.1,0.00025438024309674034,0.011187347446263929,0.0

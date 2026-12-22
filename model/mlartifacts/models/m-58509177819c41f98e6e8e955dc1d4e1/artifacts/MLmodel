@@ -1,0 +1,37 @@
+artifact_path: file:///workspace/scratch/17a9f0cd29d6/module4/dreams-module4/mlartifacts/models/m-58509177819c41f98e6e8e955dc1d4e1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.14
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-58509177819c41f98e6e8e955dc1d4e1
+model_size_bytes: 2575
+model_uuid: m-58509177819c41f98e6e8e955dc1d4e1
+prompts: null
+run_id: 8c76b70d3bb14f818457de35dc3dd431
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "days_since_activity", "required": false},
+    {"type": "double", "name": "attendance_90d", "required": false}, {"type": "double",
+    "name": "savings_frequency_90d", "required": true}, {"type": "long", "name": "attendance_unknown",
+    "required": true}, {"type": "long", "name": "savings_unknown", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-28 16:30:10.647706'

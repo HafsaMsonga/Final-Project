@@ -1,0 +1,23 @@
+Model identity
+RandomForestClassifier inside median imputation, missingness indicators and StandardScaler pipeline; 200 trees, depth 3, minimum leaf 10. Registry name DREAMS_Inactivity_Demo, version 1, alias candidate, Staging and NOT_FOR_DEPLOYMENT tag (Msonga, 2026b).
+
+Intended use
+Educational preparation for human reviewed mentorship support. Outputs describe simulated 90 day account inactivity; they do not decide lending, cause benefit payments or establish programme impact (Msonga, 2026a, 2026b).
+
+Data and evaluation
+Exact seed 42 Module 3 synthetic export; 3715 eligible households; stratified household split 2229 training, 743 validation and 743 test. One decision date prevents a real temporal holdout. Model and hyperparameters were selected without test driven reselection (Msonga, 2026b).
+
+Performance
+Test accuracy 0.598; precision 0.633; recall 0.430; F1 0.512; ROC AUC 0.609 with bootstrap interval 0.568 to 0.648; Brier 0.240. Precision at 85 is 0.718, lift 1.461, recovering 61 of 365 inactive cases. Threshold 0.5 and top 85 are separate policies (Msonga, 2026b).
+
+Fairness and restrictions
+Capacity age FNR gap 0.1058 exceeds the 0.10 investigation threshold. Age mitigation still fails and is not capacity constrained. Sex, age, region and remoteness are audit only in the base model. No claim of fairness or legal certification is justified (Fairlearn, n.d.-a; Msonga, 2026b).
+
+Explainability and limitations
+SHAP contributions are dominated by missing historic activity. Missingness can proxy access and reporting conditions. Counterfactuals include record completion and fractional recency; they need evidence and are not causal recommendations. Synthetic patterns may not transfer to real beneficiaries (SHAP, n.d.; DiCE, n.d.; Msonga, 2026b).
+
+API and controls
+Local FastAPI /predict loads the serialized forest, rejects protected/extra fields and invalid ranges, and labels every response as a synthetic demo. deployment_approved remains false. Authentication, live audit integration and secure hosting are not implemented (FastAPI, n.d.; Msonga, 2026b).
+
+Monitoring and release decision
+Keep the candidate for education and fresh testing only. Prior to a pilot, require approved real data, later cohort evaluation, source completeness checks, capacity aware fairness, human review, documented privacy controls and sponsor approval. Track coverage, missingness, calibration, precision at k and subgroup errors (Mitchell et al., 2019; Msonga, 2026a, 2026b).

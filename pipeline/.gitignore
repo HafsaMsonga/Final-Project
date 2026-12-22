@@ -1,0 +1,14 @@
+.venv/
+.env
+*.csv
+*.parquet
+*.sqlite
+__pycache__/
+.ipynb_checkpoints/
+mlruns/
+!docs/kanban_tickets.csv
+
+# Only the included explicitly fictional demo files and documentation.
+!data/raw/*_demo.csv
+!data/processed/*_DEMO.csv
+!docs/*.csv

@@ -1,0 +1,7 @@
+{
+  "test_auc_bootstrap_95ci": [
+    0.5677398061876716,
+    0.648302628326202
+  ],
+  "bootstrap_repetitions": 600
+}

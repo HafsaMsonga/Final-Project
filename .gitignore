@@ -1,9 +1,8 @@
 __pycache__/
-.pytest_cache/
+*.pyc
 .venv/
 .env
-logs/
-
-# Archived validation evidence shipped with the synthetic candidate.
-!logs/
-!logs/*.log
+.streamlit/secrets.toml
+monitoring/retraining.db
+monitoring/current_groups.csv
+monitoring/evidently_drift.html

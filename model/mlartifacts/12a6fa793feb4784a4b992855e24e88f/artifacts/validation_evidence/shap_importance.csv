@@ -1,0 +1,9 @@
+feature,mean_absolute_shap
+missingindicator_days_since_activity,0.05376549756878847
+days_since_activity,0.018710338956274726
+missingindicator_attendance_90d,0.007753785770984368
+savings_frequency_90d,0.002060999956811724
+missingindicator_savings_frequency_90d,0.001919295413679973
+attendance_90d,0.0018259232183535613
+attendance_unknown,0.0018168797789205062
+savings_unknown,0.000436847017478892

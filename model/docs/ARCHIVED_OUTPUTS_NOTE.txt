@@ -1,0 +1,1 @@
+Academic report drafts and word-count notes are retained in the private submission files rather than the public technical repository. Original experiment records remain unchanged for traceability.

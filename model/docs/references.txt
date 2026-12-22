@@ -1,0 +1,11 @@
+Fairlearn. (n.d.). User guide. https://fairlearn.org/main/user_guide/index.html
+
+Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. Advances in Neural Information Processing Systems, 30. https://arxiv.org/abs/1705.07874
+
+Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019). Model cards for model reporting. Proceedings of the Conference on Fairness, Accountability, and Transparency, 220–229. https://doi.org/10.1145/3287560.3287596
+
+Msonga, H. (2026). DREAMS financial inclusion and mentorship analytics: Modules 1–4 project documentation and validation artifacts [Unpublished BAN6800 coursework and reproducible synthetic-data experiment records]. Nexford University.
+
+National Institute of Standards and Technology (NIST). (2023). Artificial intelligence risk management framework (AI RMF 1.0). https://doi.org/10.6028/NIST.AI.100-1
+
+Scikit-learn. (n.d.). User guide. https://scikit-learn.org/stable/user_guide.html

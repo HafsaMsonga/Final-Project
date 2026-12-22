@@ -1,0 +1,10 @@
+{
+  "report_body_words_including_tables_and_captions": 2264,
+  "narrative_words": 1975,
+  "executed_notebook_cells": 5,
+  "api_test_status": 200,
+  "model_sha256": "61adf39b16b6774d91f86d8d74f051fd157f3a81e62b563f48078d13ca416389",
+  "release_decision": "DEMONSTRATION_ONLY",
+  "remaining_external_item": "Instructor confirmation of synthetic data or authorised replacement and revalidation; live GitHub URL; MLflow UI evidence; official disclosure review.",
+  "packaging_note": "Report revised and archive integrity checked; technical checks preserved from original execution, not rerun."
+}

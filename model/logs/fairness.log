@@ -1,0 +1,15 @@
+     attribute                      mode  demographic_parity_difference  disparate_impact_ratio_min_max  equalized_odds_difference  fnr_gap  selected  accuracy  any_inconclusive
+           sex             threshold_0.5                       0.022933                        0.934226                   0.080238 0.055644       248  0.597577             False
+           sex            outreach_top85                       0.012647                        0.896849                   0.020564 0.020564        85  0.558546             False
+           sex equalized_odds_calibrated                       0.087662                        0.863811                   0.098361 0.063984       436  0.554509             False
+      age_band             threshold_0.5                       0.029923                        0.914835                   0.032667 0.032667       248  0.597577             False
+      age_band            outreach_top85                       0.075264                        0.502717                   0.105757 0.105757        85  0.558546             False
+      age_band equalized_odds_calibrated                       0.080178                        0.721645                   0.110521 0.110521       184  0.567968             False
+        region             threshold_0.5                       0.004561                        0.986404                   0.010683 0.004264       248  0.597577             False
+        region            outreach_top85                       0.025750                        0.792226                   0.056019 0.007140        85  0.558546             False
+        region equalized_odds_calibrated                       0.048073                        0.878715                   0.083042 0.013665       272  0.581427             False
+travel_cluster             threshold_0.5                       0.028002                        0.918222                   0.121574 0.047551       248  0.597577             False
+travel_cluster            outreach_top85                       0.020186                        0.832652                   0.063908 0.013869        85  0.558546             False
+travel_cluster equalized_odds_calibrated                       0.009923                        0.979760                   0.118860 0.084990       362  0.567968             False
+    sex_region             threshold_0.5                       0.028001                        0.920826                   0.129268 0.078327       248  0.597577             False
+    sex_region            outreach_top85                       0.071296                        0.506019                   0.098200 0.098200        85  0.558546             False

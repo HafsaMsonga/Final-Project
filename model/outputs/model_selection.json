@@ -1,0 +1,56 @@
+{
+  "champion": "forest",
+  "selected_on": "validation precision@85, ROC-AUC tie-break",
+  "selection_time_utc": "2026-11-28T16:30:34.408181+00:00",
+  "validation": {
+    "logistic": {
+      "accuracy": 0.5706594885598923,
+      "precision": 0.5877862595419847,
+      "recall": 0.42191780821917807,
+      "f1": 0.49122807017543857,
+      "roc_auc": 0.5532470826991375,
+      "average_precision": 0.5405085182308866,
+      "brier": 0.24836760216961848,
+      "precision_at_85": 0.5176470588235295,
+      "prevalence": 0.49125168236877526,
+      "lift_at_85": 1.053730862207897,
+      "confusion": [
+        [
+          270,
+          108
+        ],
+        [
+          211,
+          154
+        ]
+      ]
+    },
+    "forest": {
+      "accuracy": 0.5706594885598923,
+      "precision": 0.5877862595419847,
+      "recall": 0.42191780821917807,
+      "f1": 0.49122807017543857,
+      "roc_auc": 0.554272667971298,
+      "average_precision": 0.5403777359604366,
+      "brier": 0.24612168502526702,
+      "precision_at_85": 0.5647058823529412,
+      "prevalence": 0.49125168236877526,
+      "lift_at_85": 1.1495245769540692,
+      "confusion": [
+        [
+          270,
+          108
+        ],
+        [
+          211,
+          154
+        ]
+      ]
+    }
+  },
+  "params": {
+    "class_weight": null,
+    "max_depth": 3,
+    "min_samples_leaf": 10
+  }
+}

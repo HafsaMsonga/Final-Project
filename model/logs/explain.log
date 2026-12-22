@@ -1,0 +1,65 @@
+  0%|          | 0/1 [00:00<?, ?it/s]/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/home/agent/.local/lib/python3.12/site-packages/dice_ml/explainer_interfaces/dice_random.py:116: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '1.0' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  candidate_cfs.at[k, selected_features[k][0]] = random_instances.at[k, selected_features[k][0]]
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but StandardScaler was fitted without feature names
+  warnings.warn(
+100%|██████████| 1/1 [00:00<00:00,  2.00it/s]100%|██████████| 1/1 [00:00<00:00,  2.00it/s]
+{
+  "shap_units": "probability",
+  "max_additivity_error": 2.0913328846461354e-09,
+  "local_examples": [
+    {
+      "household_id": "DEMO-04235",
+      "probability": 0.6293218499588922,
+      "base_value": 0.48033831936417476,
+      "contributions": {
+        "days_since_activity": 0.03156221162731526,
+        "attendance_90d": 0.015942944047274067,
+        "savings_frequency_90d": 0.0021684528338664676,
+        "attendance_unknown": -0.0006857958811451681,
+        "savings_unknown": 0.00027726446482120084,
+        "missingindicator_days_since_activity": 0.1002254364581313,
+        "missingindicator_attendance_90d": -0.0018416430370416493,
+        "missingindicator_savings_frequency_90d": 0.0013346599499345756
+      }
+    },
+    {
+      "household_id": "DEMO-01694",
+      "probability": 0.3911492150677854,
+      "base_value": 0.48033831936417476,
+      "contributions": {
+        "days_since_activity": -0.03881215769855771,
+        "attendance_90d": -0.0004945444906479679,
+        "savings_frequency_90d": -0.009018950730096549,
+        "attendance_unknown": -0.000735063917527441,
+        "savings_unknown": 0.00021368155459640546,
+        "missingindicator_days_since_activity": -0.03607742423890158,
+        "missingindicator_attendance_90d": -0.006577919595583808,
+        "missingindicator_savings_frequency_90d": 0.0023132751864613967
+      }
+    }
+  ],
+  "counterfactual_query_probability": 0.6293218499588922,
+  "counterfactuals_found": 4
+}
