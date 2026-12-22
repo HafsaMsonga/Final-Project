@@ -1,0 +1,1 @@
+{"purpose":"SYNTHETIC_EDUCATIONAL_DEMO","model_version":1,"candidate_only":true,"deployment_approved":false,"capacity":85,"fnr_gap_max":0.10,"min_group_n":30,"public_cell_min":10,"min_precision_lift":1.2,"score_psi_review":0.2,"auc_drop_review":0.05}

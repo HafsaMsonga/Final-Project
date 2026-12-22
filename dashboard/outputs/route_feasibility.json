@@ -1,0 +1,21 @@
+{
+  "week_start": "2025-09-29",
+  "cohort_n": 743,
+  "route_count": 20,
+  "closed_route_count": 3,
+  "closed_route_cohort_n": 128,
+  "total_slots": 85,
+  "global_selected": 85,
+  "global_inactive": 61,
+  "global_precision": 0.7176470588235294,
+  "global_overbooked": 22,
+  "global_closed_route_selected": 8,
+  "route_selected": 85,
+  "route_inactive": 58,
+  "route_precision": 0.6823529411764706,
+  "route_overbooked": 0,
+  "route_unused": 0,
+  "deployment_approved": false,
+  "note": "Retrospective, synthetic held-out feasibility illustration; not new validation, impact evidence or a selected operational policy.",
+  "route_age_fnr_gap": 0.165237511909623
+}

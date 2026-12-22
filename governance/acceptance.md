@@ -1,0 +1,8 @@
+# Governance and release decision
+Synthetic-only status: BLOCKED for operational deployment. No loan decisions. FNR gap >0.10 requires investigation; subgroup n<30 or inadequate positive/negative counts inconclusive. Public cells n<10 suppressed. Stakeholders: M&E product owner, programme coordinator decision owner, branch data steward, field lead, IT/security, independent data-protection/compliance review, partner and participant representative. Roles proposed.
+
+## Audit and incident records
+Store source hashes, release ID, model version, validation dates, code commit, metrics/denominators, data access approvals, decision and responsible reviewer. Explanation store: case pseudonym, feature snapshot, model/data hashes, score, SHAP contribution, timestamp, reviewer, override reason. Use restricted role-based storage; no public actual records. Review proposed demo deletion 90 days after assessment; operational retention to be approved. If privacy or equity incident occurs, stop scoring, move to manual process, preserve logs securely, investigate affected cohort, inform appropriate owner, evaluate notification duties, validate correction, document sign-off before reinstating. Decommission by revoking credentials, stopping schedules/API, archiving approved audit records, securely deleting other records and notifying users.
+
+## Release prerequisites
+Instructor acceptance of synthetic data; genuine project board and GitHub workflow evidence; local/hosted API and dashboard tests; actual approved data and temporal validation for any real pilot; subgroup validity and data quality; legal and security review; human review and feedback controls. Operational release is not permitted by this candidate.
