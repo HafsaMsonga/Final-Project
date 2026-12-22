@@ -1,0 +1,26 @@
+services:
+  pipeline:
+    build: ./pipeline
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.demo
+    working_dir: /project/model
+    command: python -m uvicorn src.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "127.0.0.1:8000:8000"
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.demo
+    working_dir: /project/dashboard
+    command: python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+    ports:
+      - "127.0.0.1:8501:8501"
+  monitoring:
+    build:
+      context: .
+      dockerfile: Dockerfile.demo
+    command: python -m streamlit run monitoring/app.py --server.address 0.0.0.0 --server.port 8502
+    ports:
+      - "127.0.0.1:8502:8502"
